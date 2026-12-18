@@ -130,3 +130,10 @@ dmypy.json
 
 # Generated image
 plot.png
+
+# Local
+.venv/
+*.mp4
+*.gif
+!images/*.gif
+plot.png
